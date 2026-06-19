@@ -1,0 +1,18 @@
+{
+  "name": "zhangqingchu-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "web:dev": "pnpm --filter @zhangqingchu/web dev",
+    "web:build": "pnpm --filter @zhangqingchu/web build",
+    "api:dev": "pnpm --filter @zhangqingchu/api start:dev",
+    "api:build": "pnpm --filter @zhangqingchu/api build",
+    "api:check": "pnpm --filter @zhangqingchu/api typecheck"
+  },
+  "packageManager": "pnpm@10.0.0",
+  "pnpm": {
+    "overrides": {
+      "vite": "6.3.5"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+2026-06-19 11:03:30: [31m[Nest] 16560  - [39m2026/06/19 11:03:30 [31m  ERROR[39m [38;5;3m[ExceptionsHandler] [39m[31mOperand should contain 1 column(s)[39m
+2026-06-19 11:03:30: QueryFailedError: Operand should contain 1 column(s)
+    at Query.onResult (D:\app\小程序设计实现\node_modules\typeorm\driver\src\driver\mysql\MysqlQueryRunner.ts:246:33)
+    at Query.execute (D:\app\小程序设计实现\node_modules\mysql2\lib\commands\command.js:36:14)
+    at PoolConnection.handlePacket (D:\app\小程序设计实现\node_modules\mysql2\lib\base\connection.js:475:34)
+    at PacketParser.onPacket (D:\app\小程序设计实现\node_modules\mysql2\lib\base\connection.js:93:12)
+    at PacketParser.executeStart (D:\app\小程序设计实现\node_modules\mysql2\lib\packet_parser.js:75:16)
+    at Socket.<anonymous> (D:\app\小程序设计实现\node_modules\mysql2\lib\base\connection.js:100:25)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)

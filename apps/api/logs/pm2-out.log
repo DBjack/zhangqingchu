@@ -1,0 +1,128 @@
+2026-06-19 10:31:29: [32m[Nest] 26468  - [39m2026/06/19 10:31:29 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+2026-06-19 10:31:29: [32m[Nest] 26468  - [39m2026/06/19 10:31:29 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +10ms[39m
+2026-06-19 10:31:29: [32m[Nest] 26468  - [39m2026/06/19 10:31:29 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+2026-06-19 10:31:29: [32m[Nest] 26468  - [39m2026/06/19 10:31:29 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:29: [32m[Nest] 26468  - [39m2026/06/19 10:31:29 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +405ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBillingModule dependencies initialized[39m[38;5;3m +1ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBillingController {/api/v1}:[39m[38;5;3m +3ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/health, GET} route[39m[38;5;3m +2ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/categories, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports, GET} route[39m[38;5;3m +1ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/upload, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/:id/confirm, POST} route[39m[38;5;3m +1ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions/:id/category, PATCH} route[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/recent, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly/ai, POST} route[39m[38;5;3m +1ms[39m
+2026-06-19 10:31:30: [32m[Nest] 26468  - [39m2026/06/19 10:31:30 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +150ms[39m
+2026-06-19 10:35:33: [95m[Nest] 26468  - [39m2026/06/19 10:35:33 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 10:35:33: [95m[Nest] 26468  - [39m2026/06/19 10:35:33 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 10:35:34: [95m[Nest] 26468  - [39m2026/06/19 10:35:34 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 10:35:34: [95m[Nest] 26468  - [39m2026/06/19 10:35:34 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 10:58:00: [95m[Nest] 26468  - [39m2026/06/19 10:58:00 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 10:58:00: [95m[Nest] 26468  - [39m2026/06/19 10:58:00 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 10:58:04: [95m[Nest] 26468  - [39m2026/06/19 10:58:04 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 10:58:04: [95m[Nest] 26468  - [39m2026/06/19 10:58:04 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 10:58:09: [95m[Nest] 26468  - [39m2026/06/19 10:58:09 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 10:58:09: [95m[Nest] 26468  - [39m2026/06/19 10:58:09 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 10:58:13: [95m[Nest] 26468  - [39m2026/06/19 10:58:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 10:58:13: [95m[Nest] 26468  - [39m2026/06/19 10:58:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 10:58:13: [95m[Nest] 26468  - [39m2026/06/19 10:58:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 10:58:13: [95m[Nest] 26468  - [39m2026/06/19 10:58:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +9ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +375ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBillingModule dependencies initialized[39m[38;5;3m +1ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBillingController {/api/v1}:[39m[38;5;3m +4ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/health, GET} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/categories, GET} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/upload, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/:id/confirm, POST} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions/:id/category, PATCH} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/recent, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:00:03: [32m[Nest] 17508  - [39m2026/06/19 11:00:03 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly/ai, POST} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:00:04: [32m[Nest] 17508  - [39m2026/06/19 11:00:04 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +122ms[39m
+2026-06-19 11:00:10: [95m[Nest] 17508  - [39m2026/06/19 11:00:10 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:00:10: [95m[Nest] 17508  - [39m2026/06/19 11:00:10 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:00:19: [95m[Nest] 17508  - [39m2026/06/19 11:00:19 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:00:19: [95m[Nest] 17508  - [39m2026/06/19 11:00:19 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:00:28: [95m[Nest] 17508  - [39m2026/06/19 11:00:28 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:00:28: [95m[Nest] 17508  - [39m2026/06/19 11:00:28 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:00:38: [95m[Nest] 17508  - [39m2026/06/19 11:00:38 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:00:38: [95m[Nest] 17508  - [39m2026/06/19 11:00:38 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:00:47: [95m[Nest] 17508  - [39m2026/06/19 11:00:47 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:00:47: [95m[Nest] 17508  - [39m2026/06/19 11:00:47 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:00:57: [95m[Nest] 17508  - [39m2026/06/19 11:00:57 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing imports for user 1[39m
+2026-06-19 11:00:57: [95m[Nest] 17508  - [39m2026/06/19 11:00:57 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 19 imports for user 1[39m
+2026-06-19 11:01:11: [95m[Nest] 17508  - [39m2026/06/19 11:01:11 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing imports for user 1[39m
+2026-06-19 11:01:11: [95m[Nest] 17508  - [39m2026/06/19 11:01:11 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 19 imports for user 1[39m
+2026-06-19 11:02:05: [32m[Nest] 16560  - [39m2026/06/19 11:02:05 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+2026-06-19 11:02:05: [32m[Nest] 16560  - [39m2026/06/19 11:02:05 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +10ms[39m
+2026-06-19 11:02:05: [32m[Nest] 16560  - [39m2026/06/19 11:02:05 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:05: [32m[Nest] 16560  - [39m2026/06/19 11:02:05 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:05: [32m[Nest] 16560  - [39m2026/06/19 11:02:05 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +414ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBillingModule dependencies initialized[39m[38;5;3m +1ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBillingController {/api/v1}:[39m[38;5;3m +3ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/health, GET} route[39m[38;5;3m +2ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/categories, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports, GET} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/upload, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/:id/confirm, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, GET} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions/:id/category, PATCH} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/recent, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly/ai, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:02:06: [32m[Nest] 16560  - [39m2026/06/19 11:02:06 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +148ms[39m
+2026-06-19 11:02:22: [95m[Nest] 16560  - [39m2026/06/19 11:02:22 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing imports for user 1[39m
+2026-06-19 11:02:22: [95m[Nest] 16560  - [39m2026/06/19 11:02:22 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 19 imports for user 1[39m
+2026-06-19 11:02:30: [95m[Nest] 16560  - [39m2026/06/19 11:02:30 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing imports for user 1[39m
+2026-06-19 11:02:30: [95m[Nest] 16560  - [39m2026/06/19 11:02:30 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 19 imports for user 1[39m
+2026-06-19 11:02:40: [95m[Nest] 16560  - [39m2026/06/19 11:02:40 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing imports for user 1[39m
+2026-06-19 11:02:40: [95m[Nest] 16560  - [39m2026/06/19 11:02:40 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 19 imports for user 1[39m
+2026-06-19 11:03:24: [95m[Nest] 16560  - [39m2026/06/19 11:03:24 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing imports for user 1[39m
+2026-06-19 11:03:24: [95m[Nest] 16560  - [39m2026/06/19 11:03:24 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 19 imports for user 1[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +10ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +372ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBillingModule dependencies initialized[39m[38;5;3m +1ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBillingController {/api/v1}:[39m[38;5;3m +3ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/health, GET} route[39m[38;5;3m +2ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/categories, GET} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/upload, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/:id/confirm, POST} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/transactions/:id/category, PATCH} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly, GET} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/recent, GET} route[39m[38;5;3m +1ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports/monthly/ai, POST} route[39m[38;5;3m +0ms[39m
+2026-06-19 11:05:07: [32m[Nest] 5672  - [39m2026/06/19 11:05:07 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +132ms[39m
+2026-06-19 11:05:13: [95m[Nest] 5672  - [39m2026/06/19 11:05:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:05:13: [95m[Nest] 5672  - [39m2026/06/19 11:05:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:05:23: [95m[Nest] 5672  - [39m2026/06/19 11:05:23 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:05:23: [95m[Nest] 5672  - [39m2026/06/19 11:05:23 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:39:13: [95m[Nest] 5672  - [39m2026/06/19 11:39:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:39:13: [95m[Nest] 5672  - [39m2026/06/19 11:39:13 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m
+2026-06-19 11:39:16: [95m[Nest] 5672  - [39m2026/06/19 11:39:16 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mListing categories[39m
+2026-06-19 11:39:16: [95m[Nest] 5672  - [39m2026/06/19 11:39:16 [95m  DEBUG[39m [38;5;3m[BillingService] [39m[95mFound 7 categories[39m

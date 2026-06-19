@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>账清楚 - 轻量级智能账单整理小程序</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f6f8fb;
+      color: #1f2937;
+      line-height: 1.7;
+    }
+
+    .page {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .hero {
+      padding: 64px 44px;
+      border-radius: 32px;
+      background:
+        radial-gradient(circle at top right, rgba(255,255,255,0.3), transparent 28%),
+        linear-gradient(135deg, #2563eb, #14b8a6);
+      color: #ffffff;
+      box-shadow: 0 24px 70px rgba(37, 99, 235, 0.25);
+    }
+
+    .badge {
+      display: inline-flex;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: 48px;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 760px;
+      font-size: 22px;
+      opacity: 0.96;
+    }
+
+    .section {
+      margin-top: 32px;
+      padding: 34px;
+      border-radius: 28px;
+      background: #ffffff;
+      box-shadow: 0 14px 38px rgba(15, 23, 42, 0.06);
+    }
+
+    .section h2 {
+      margin: 0 0 18px;
+      font-size: 28px;
+      color: #111827;
+    }
+
+    .section p {
+      margin: 0 0 14px;
+      color: #4b5563;
+    }
+
+    .highlight {
+      margin-top: 18px;
+      padding: 20px 24px;
+      border-left: 5px solid #2563eb;
+      background: #eff6ff;
+      border-radius: 18px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #1d4ed8;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .card {
+      padding: 22px;
+      border-radius: 20px;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: #111827;
+    }
+
+    .card p {
+      margin: 0;
+      color: #4b5563;
+      font-size: 15px;
+    }
+
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .step {
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: #ecfeff;
+      color: #0f766e;
+      font-weight: 700;
+    }
+
+    .list {
+      margin: 0;
+      padding-left: 22px;
+      color: #4b5563;
+    }
+
+    .list li {
+      margin: 8px 0;
+    }
+
+    .tech {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .tech-item {
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: #f3f4f6;
+      color: #374151;
+      font-weight: 600;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .timeline-item {
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: #fafafa;
+      border: 1px solid #e5e7eb;
+    }
+
+    .timeline-item strong {
+      display: block;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+
+    .footer {
+      margin-top: 32px;
+      text-align: center;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 24px 16px;
+      }
+
+      .hero {
+        padding: 42px 26px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .section {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="badge">微信小程序 / 本地解析 / 轻量记账工具</div>
+      <h1>账清楚</h1>
+      <p>每月 5 分钟，自动整理微信、支付宝、银行卡账单，让用户真正知道钱花哪了。</p>
+    </section>
+
+    <section class="section">
+      <h2>项目简介</h2>
+      <p>
+        账清楚是一款轻量级智能账单整理小程序，帮助用户把微信、支付宝、银行卡、信用卡等多个平台的账单统一整理成一份清晰的月度消费报告。
+      </p>
+      <p>
+        它不要求用户每天打开 App 手动记账，而是通过账单导入、本地解析、自动分类和报告生成，降低记账门槛。
+      </p>
+      <div class="highlight">
+        核心卖点：每月 5 分钟，自动整理多平台消费账单。
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>产品形式</h2>
+      <p>
+        首版采用微信小程序形态，不做重 App，也不强依赖后端服务。用户在小程序内完成账单文件选择、本地解析、本地分类和报告查看。
+      </p>
+      <div class="highlight">
+        小程序端完成核心闭环：导入账单 → 本地解析 → 自动分类 → 生成报告。
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>用户痛点</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>消费平台分散</h3>
+          <p>微信、支付宝、银行卡、信用卡各有账单，用户很难看到完整消费情况。</p>
+        </div>
+        <div class="card">
+          <h3>手动记账麻烦</h3>
+          <p>每天记录每一笔消费成本太高，大多数人很难长期坚持。</p>
+        </div>
+        <div class="card">
+          <h3>账单不会分析</h3>
+          <p>即使导出了账单，普通用户也很难自己整理、分类和复盘。</p>
+        </div>
+        <div class="card">
+          <h3>月底不知道钱去哪了</h3>
+          <p>用户只知道余额变少，却不知道哪些消费变多、哪些消费可以减少。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>核心功能</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>多平台账单导入</h3>
+          <p>支持微信、支付宝、银行卡、信用卡等账单文件导入。</p>
+        </div>
+        <div class="card">
+          <h3>小程序本地解析</h3>
+          <p>在小程序端读取 CSV / 简单 Excel 账单文件，提取交易数据。</p>
+        </div>
+        <div class="card">
+          <h3>自动分类与去重</h3>
+          <p>基于金额、时间、商户和关键词规则，对消费进行分类和重复识别。</p>
+        </div>
+        <div class="card">
+          <h3>月度消费报告</h3>
+          <p>生成总支出、分类占比、消费趋势、高频商户和异常支出分析。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>使用流程</h2>
+      <div class="flow">
+        <span class="step">1. 导出账单</span>
+        <span class="step">2. 小程序选择文件</span>
+        <span class="step">3. 本地解析</span>
+        <span class="step">4. 自动分类</span>
+        <span class="step">5. 生成报告</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>项目亮点</h2>
+      <ul class="list">
+        <li>把“每天记账”变成“每月整理一次账单”。</li>
+        <li>使用微信小程序作为轻量入口，无需下载 App。</li>
+        <li>首版不强依赖后端，账单可在本地处理，降低实现复杂度。</li>
+        <li>用户主动导入账单，不需要提供微信、支付宝、银行卡密码。</li>
+        <li>聚合多个消费平台，形成完整消费视图。</li>
+        <li>后续可逐步扩展 AI 分类、AI 月度总结和省钱建议。</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>首版 MVP 技术方案</h2>
+      <div class="tech">
+        <div class="tech-item">产品形态：微信小程序</div>
+        <div class="tech-item">开发方式：原生小程序 / uni-app + Vue3</div>
+        <div class="tech-item">文件选择：wx.chooseMessageFile</div>
+        <div class="tech-item">文件读取：wx.getFileSystemManager</div>
+        <div class="tech-item">账单解析：前端 JS 解析 CSV / 简单 Excel</div>
+        <div class="tech-item">数据存储：小程序本地缓存 / 本地文件存储</div>
+        <div class="tech-item">图表展示：ECharts 小程序版</div>
+        <div class="tech-item">分类方式：关键词规则 + 用户自定义规则</div>
+        <div class="tech-item">隐私策略：首版本地处理，不上传服务器</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>后续扩展方向</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>第二阶段：小程序 + 云函数</strong>
+          支持复杂 Excel / PDF 解析、AI 分类、AI 月度总结和历史报告同步。
+        </div>
+        <div class="timeline-item">
+          <strong>第三阶段：完整服务端能力</strong>
+          当产品商业化后，再扩展用户系统、云端账本、多端同步、会员能力和更完整的数据分析能力。
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>一句话总结</h2>
+      <div class="highlight">
+        账清楚：一个轻量级小程序账单整理助手，每月 5 分钟，帮用户看清钱花哪了。
+      </div>
+    </section>
+
+    <footer class="footer">
+      账清楚 · 轻量级智能账单整理小程序
+    </footer>
+  </main>
+</body>
+</html>

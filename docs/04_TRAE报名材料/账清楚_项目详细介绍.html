@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>账清楚 - 智能账单整理工具</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f6f8fb;
+      color: #1f2937;
+      line-height: 1.7;
+    }
+
+    .page {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .hero {
+      padding: 64px 44px;
+      border-radius: 32px;
+      background:
+        radial-gradient(circle at top right, rgba(255,255,255,0.3), transparent 28%),
+        linear-gradient(135deg, #2563eb, #14b8a6);
+      color: #ffffff;
+      box-shadow: 0 24px 70px rgba(37, 99, 235, 0.25);
+    }
+
+    .badge {
+      display: inline-flex;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: 48px;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 720px;
+      font-size: 22px;
+      opacity: 0.96;
+    }
+
+    .section {
+      margin-top: 32px;
+      padding: 34px;
+      border-radius: 28px;
+      background: #ffffff;
+      box-shadow: 0 14px 38px rgba(15, 23, 42, 0.06);
+    }
+
+    .section h2 {
+      margin: 0 0 18px;
+      font-size: 28px;
+      color: #111827;
+    }
+
+    .section p {
+      margin: 0 0 14px;
+      color: #4b5563;
+    }
+
+    .highlight {
+      margin-top: 18px;
+      padding: 20px 24px;
+      border-left: 5px solid #2563eb;
+      background: #eff6ff;
+      border-radius: 18px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #1d4ed8;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .card {
+      padding: 22px;
+      border-radius: 20px;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: #111827;
+    }
+
+    .card p {
+      margin: 0;
+      color: #4b5563;
+      font-size: 15px;
+    }
+
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .step {
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: #ecfeff;
+      color: #0f766e;
+      font-weight: 700;
+    }
+
+    .list {
+      margin: 0;
+      padding-left: 22px;
+      color: #4b5563;
+    }
+
+    .list li {
+      margin: 8px 0;
+    }
+
+    .tech {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .tech-item {
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: #f3f4f6;
+      color: #374151;
+      font-weight: 600;
+    }
+
+    .footer {
+      margin-top: 32px;
+      text-align: center;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 24px 16px;
+      }
+
+      .hero {
+        padding: 42px 26px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .section {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="badge">AI 应用 / 效率工具 / 个人财务管理</div>
+      <h1>账清楚</h1>
+      <p>每月 5 分钟，自动整理微信、支付宝、银行卡账单，让用户真正知道钱花哪了。</p>
+    </section>
+
+    <section class="section">
+      <h2>项目简介</h2>
+      <p>
+        账清楚是一款智能账单整理工具，帮助用户把微信、支付宝、银行卡、信用卡等多个平台的账单统一整理成一份清晰的月度消费报告。
+      </p>
+      <p>
+        它不要求用户每天打开 App 手动记账，而是通过账单导入、自动解析、AI 分类和消费总结，降低记账门槛。
+      </p>
+      <div class="highlight">
+        核心卖点：每月 5 分钟，自动整理多平台消费账单。
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>用户痛点</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>消费平台分散</h3>
+          <p>微信、支付宝、银行卡、信用卡各有账单，用户很难看到完整消费情况。</p>
+        </div>
+        <div class="card">
+          <h3>手动记账麻烦</h3>
+          <p>每天记录每一笔消费成本太高，大多数人很难长期坚持。</p>
+        </div>
+        <div class="card">
+          <h3>账单不会分析</h3>
+          <p>即使导出了账单，普通用户也很难自己整理、分类和复盘。</p>
+        </div>
+        <div class="card">
+          <h3>月底不知道钱去哪了</h3>
+          <p>用户只知道余额变少，却不知道哪些消费变多、哪些消费可以减少。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>核心功能</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>多平台账单导入</h3>
+          <p>支持微信、支付宝、银行卡、信用卡等账单文件导入。</p>
+        </div>
+        <div class="card">
+          <h3>自动解析与去重</h3>
+          <p>自动提取时间、金额、商户、支付方式，并识别重复账单。</p>
+        </div>
+        <div class="card">
+          <h3>AI 自动分类</h3>
+          <p>根据商户和交易说明，将消费自动归类到餐饮、交通、购物等类别。</p>
+        </div>
+        <div class="card">
+          <h3>月度消费报告</h3>
+          <p>生成总支出、分类占比、消费趋势、高频商户和异常支出分析。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>使用流程</h2>
+      <div class="flow">
+        <span class="step">1. 导出账单</span>
+        <span class="step">2. 上传文件</span>
+        <span class="step">3. 自动解析</span>
+        <span class="step">4. AI 分类</span>
+        <span class="step">5. 生成报告</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>项目亮点</h2>
+      <ul class="list">
+        <li>把“每天记账”变成“每月整理一次账单”。</li>
+        <li>聚合多个消费平台，形成完整消费视图。</li>
+        <li>AI 自动分类和总结，帮助用户快速发现消费问题。</li>
+        <li>不需要用户提供微信、支付宝、银行卡密码，隐私风险更低。</li>
+        <li>适合作为 AI 工具类、效率类、个人财务管理类产品继续迭代。</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>技术方案</h2>
+      <div class="tech">
+        <div class="tech-item">前端：Vue3 / React + TypeScript</div>
+        <div class="tech-item">后端：NestJS + MySQL</div>
+        <div class="tech-item">文件解析：CSV / Excel / PDF</div>
+        <div class="tech-item">数据可视化：ECharts</div>
+        <div class="tech-item">AI：消费分类、异常识别、月度总结</div>
+        <div class="tech-item">隐私：用户主动导入，不读取账号密码</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>一句话总结</h2>
+      <div class="highlight">
+        账清楚：每月 5 分钟，自动整理微信、支付宝、银行卡账单，让用户真正知道钱花哪了。
+      </div>
+    </section>
+
+    <footer class="footer">
+      账清楚 · 智能账单整理工具
+    </footer>
+  </main>
+</body>
+</html>
